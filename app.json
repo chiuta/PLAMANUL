@@ -1,0 +1,300 @@
+{
+  "id": "plamanul",
+  "name": "PLĂMÂNUL",
+  "tagline": "parcuri și arbori monumentali",
+  "singular": "Loc verde",
+  "icon": "🌳",
+  "color": "#1b5e20",
+  "data": "https://chiuta.ro/vatra-date/plamanul/",
+  "tag": "vatra-plamanul",
+  "version": "0.6.0",
+  "fields": {
+    "leisure": "Tip",
+    "denotation": "Statut",
+    "species": "Specie",
+    "circumference": "Circumferința (m)",
+    "start_date": "Datare",
+    "wheelchair": "Acces cu scaun rulant",
+    "opening_hours": "Program"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "park": "parc",
+    "natural_monument": "monument al naturii"
+  },
+  "reports": {
+    "ok": "✅ În regulă",
+    "damaged": "🪓 Degradat",
+    "closed": "⛔ Închis"
+  },
+  "bad": [
+    "damaged",
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "park",
+      "tag": "leisure",
+      "value": "park",
+      "label": "🌿 Parcuri"
+    },
+    {
+      "id": "tree",
+      "tag": "natural",
+      "value": "tree",
+      "label": "🌳 Arbori"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "parks and monumental trees",
+      "singular": "Green spot",
+      "fields": {
+        "leisure": "Type",
+        "denotation": "Status",
+        "species": "Species",
+        "circumference": "Circumference (m)",
+        "start_date": "Dated",
+        "wheelchair": "Wheelchair access",
+        "opening_hours": "Hours"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "park": "park",
+        "natural_monument": "natural monument"
+      },
+      "reports": {
+        "ok": "✅ Fine",
+        "damaged": "🪓 Damaged",
+        "closed": "⛔ Closed"
+      },
+      "filters": {
+        "park": "🌿 Parks",
+        "tree": "🌳 Trees"
+      }
+    },
+    "hu": {
+      "tagline": "parkok és emlékfák",
+      "singular": "Zöld hely",
+      "fields": {
+        "leisure": "Típus",
+        "denotation": "Státusz",
+        "species": "Faj",
+        "circumference": "Törzskerület (m)",
+        "start_date": "Kora",
+        "wheelchair": "Kerekesszékkel",
+        "opening_hours": "Nyitvatartás"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "park": "park",
+        "natural_monument": "természeti emlék"
+      },
+      "reports": {
+        "ok": "✅ Rendben",
+        "damaged": "🪓 Rongált",
+        "closed": "⛔ Zárva"
+      },
+      "filters": {
+        "park": "🌿 Parkok",
+        "tree": "🌳 Fák"
+      }
+    },
+    "de": {
+      "tagline": "Parks und Baumdenkmäler",
+      "singular": "Grüner Ort",
+      "fields": {
+        "leisure": "Art",
+        "denotation": "Status",
+        "species": "Art (botanisch)",
+        "circumference": "Stammumfang (m)",
+        "start_date": "Datierung",
+        "wheelchair": "Rollstuhlzugang",
+        "opening_hours": "Öffnungszeiten"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "park": "Park",
+        "natural_monument": "Naturdenkmal"
+      },
+      "reports": {
+        "ok": "✅ In Ordnung",
+        "damaged": "🪓 Beschädigt",
+        "closed": "⛔ Gesperrt"
+      },
+      "filters": {
+        "park": "🌿 Parks",
+        "tree": "🌳 Bäume"
+      }
+    },
+    "fr": {
+      "tagline": "parcs et arbres remarquables",
+      "singular": "Lieu vert",
+      "fields": {
+        "leisure": "Type",
+        "denotation": "Statut",
+        "species": "Espèce",
+        "circumference": "Circonférence (m)",
+        "start_date": "Datation",
+        "wheelchair": "Accès fauteuil",
+        "opening_hours": "Horaires"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "park": "parc",
+        "natural_monument": "monument naturel"
+      },
+      "reports": {
+        "ok": "✅ En bon état",
+        "damaged": "🪓 Dégradé",
+        "closed": "⛔ Fermé"
+      },
+      "filters": {
+        "park": "🌿 Parcs",
+        "tree": "🌳 Arbres"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde respir azi?",
+      "lead": "Parcuri și arbori monumentali din România, așa cum sunt marcați în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "🌳",
+          "Arbori deosebiți",
+          "Cei marcați în hartă ca monument, cu specia unde e trecută."
+        ],
+        [
+          "🪓",
+          "Ai văzut o problemă?",
+          "Raportează un loc degradat sau închis."
+        ]
+      ],
+      "faq": [
+        [
+          "Lista arborilor protejați e oficială?",
+          "Nu. Vine din OpenStreetMap. Pentru statutul legal consultă autoritatea de mediu."
+        ],
+        [
+          "Raportul sesizează autoritățile?",
+          "Nu. Este vizibil doar utilizatorilor. Tăierile ilegale se anunță autorităților; în urgențe sună la 112."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I breathe today?",
+      "lead": "Parks and monumental trees in Romania, as tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "🌳",
+          "Remarkable trees",
+          "Those mapped as monuments, with species where known."
+        ],
+        [
+          "🪓",
+          "Seen a problem?",
+          "Report a damaged or closed spot."
+        ]
+      ],
+      "faq": [
+        [
+          "Is the tree list official?",
+          "No. It comes from OpenStreetMap. For legal status, check with the environmental authority."
+        ],
+        [
+          "Does a report alert the authorities?",
+          "No. Only app users see it. Report illegal felling to the authorities; in emergencies call 112."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol lélegezhetek ma?",
+      "lead": "Romániai parkok és emlékfák az OpenStreetMap jelölései szerint, jelentésekkel.",
+      "cards": [
+        [
+          "🌳",
+          "Különleges fák",
+          "A térképen emlékfaként jelöltek, a fajjal, ha ismert."
+        ],
+        [
+          "🪓",
+          "Problémát láttál?",
+          "Jelentsd a rongált vagy zárt helyet."
+        ]
+      ],
+      "faq": [
+        [
+          "Hivatalos a fák listája?",
+          "Nem. Az OpenStreetMapből származik. A jogi státuszról kérdezd a környezetvédelmi hatóságot."
+        ],
+        [
+          "Értesíti a hatóságokat a jelentés?",
+          "Nem. Csak a felhasználók látják. Az illegális fakivágást jelentsd a hatóságnak; vészhelyzetben hívd a 112-t."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo atme ich heute durch?",
+      "lead": "Parks und Baumdenkmäler in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "🌳",
+          "Besondere Bäume",
+          "Als Denkmal erfasste Bäume, mit Art, soweit bekannt."
+        ],
+        [
+          "🪓",
+          "Problem gesehen?",
+          "Beschädigte oder gesperrte Orte melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist die Baumliste amtlich?",
+          "Nein. Sie stammt aus OpenStreetMap. Zum Schutzstatus die Umweltbehörde fragen."
+        ],
+        [
+          "Werden Behörden benachrichtigt?",
+          "Nein. Nur App-Nutzer sehen es. Illegale Fällungen den Behörden melden; im Notfall 112."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où respirer aujourd’hui ?",
+      "lead": "Parcs et arbres remarquables en Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "🌳",
+          "Arbres remarquables",
+          "Ceux notés comme monuments, avec l’espèce si connue."
+        ],
+        [
+          "🪓",
+          "Un problème ?",
+          "Signalez un lieu dégradé ou fermé."
+        ]
+      ],
+      "faq": [
+        [
+          "La liste des arbres est-elle officielle ?",
+          "Non. Elle vient d’OpenStreetMap. Pour le statut légal, consultez l’autorité environnementale."
+        ],
+        [
+          "Les autorités sont-elles prévenues ?",
+          "Non. Seuls les utilisateurs le voient. Signalez les coupes illégales aux autorités ; urgence : 112."
+        ]
+      ]
+    }
+  }
+}
