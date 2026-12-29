@@ -1,0 +1,55 @@
+{
+ "tagline": "horti publici et arbores monumentales",
+ "singular": "Locus viridis",
+ "fields": {
+  "leisure": "Genus",
+  "denotation": "Status",
+  "species": "Species",
+  "circumference": "Ambitus (m)",
+  "start_date": "Aetas",
+  "wheelchair": "Aditus sellae rotatili",
+  "opening_hours": "Horae"
+ },
+ "reports": {
+  "ok": "✅ Bene",
+  "damaged": "🪓 Laesum",
+  "closed": "⛔ Clausum"
+ },
+ "landing": {
+  "headline": "Ubi hodie respirem?",
+  "lead": "Horti publici et arbores monumentales in Romania, ut in OpenStreetMap notantur, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🌳",
+    "Arbores insignes",
+    "Quae ut monumenta in tabula sunt, cum specie ubi nota est."
+   ],
+   [
+    "🪓",
+    "Malum vidisti?",
+    "Locum laesum aut clausum nuntia."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne index arborum publicus?",
+    "Minime. Ex OpenStreetMap venit. De statu legitimo auctoritatem rerum naturalium consule."
+   ],
+   [
+    "Admonetne nuntius magistratus?",
+    "Minime. Tantum usores applicationis eum vident. Caesiones illicitas magistratibus defer; in periculo voca 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "park": "hortus publicus",
+  "natural_monument": "monumentum naturae"
+ },
+ "filters": {
+  "park": "🌿 Horti",
+  "tree": "🌳 Arbores"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "parkur thaj bare purane rukha",
+ "singular": "Zeleno than",
+ "fields": {
+  "leisure": "Tipo",
+  "denotation": "Statùso",
+  "species": "Fèlo",
+  "circumference": "Rotundipen (m)",
+  "start_date": "Datome",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "opening_hours": "Programo"
+ },
+ "reports": {
+  "ok": "✅ Laććho",
+  "damaged": "🪓 Phagado",
+  "closed": "⛔ Phandlo"
+ },
+ "landing": {
+  "headline": "Kaj śaj lav dihania avdives?",
+  "lead": "Parkur thaj monumentosqe rukha ande Rumùnia, sar si markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🌳",
+    "Specialne rukha",
+    "Kodola markome sar monumentur, lenqe fèloça kaj ʒanel pes."
+   ],
+   [
+    "🪓",
+    "Dikhlian problemo?",
+    "Phen kana jekh than si phagado vaj phandlo."
+   ]
+  ],
+  "faq": [
+   [
+    "E rukhenqi lìsta si oficiàlno?",
+    "Na. Avel andar OpenStreetMap. Vaś o legàlno statùso, puć i autoriteta vaś o trajimasqo than."
+   ],
+   [
+    "O raporto ʒanavel e autoritete?",
+    "Na. Numa e manuśa save labăren i aplikàcia dikhen les. Phen e autoritetenqe kana śinen rukha bi mukhlimnasqo; ande urʒènca akhar 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "park": "parko",
+  "natural_monument": "naturaqo monumènto"
+ },
+ "filters": {
+  "park": "🌿 Parkur",
+  "tree": "🌳 Rukha"
+ }
+}

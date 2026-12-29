@@ -1,0 +1,55 @@
+{
+ "tagline": "parkovi i spomenička stabla",
+ "singular": "Zeleni kutak",
+ "fields": {
+  "leisure": "Vrsta",
+  "denotation": "Status",
+  "species": "Biljna vrsta",
+  "circumference": "Opseg (m)",
+  "start_date": "Datira iz",
+  "wheelchair": "Pristup kolicima",
+  "opening_hours": "Radno vrijeme"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "damaged": "🪓 Oštećeno",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje danas mogu predahnuti?",
+  "lead": "Parkovi i spomenička stabla u Rumunjskoj, kako su označeni u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "🌳",
+    "Posebna stabla",
+    "Ona ucrtana kao spomenici, s vrstom gdje je poznata."
+   ],
+   [
+    "🪓",
+    "Vidiš problem?",
+    "Prijavi oštećeno ili zatvoreno mjesto."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li popis stabala službeni?",
+    "Ne. Dolazi iz OpenStreetMap. Pravni status provjeri kod tijela za zaštitu okoliša."
+   ],
+   [
+    "Obavještava li prijava nadležne?",
+    "Ne. Vide je samo korisnici aplikacije. Nezakonitu sječu prijavi nadležnima; u hitnim slučajevima nazovi 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "park": "park",
+  "natural_monument": "spomenik prirode"
+ },
+ "filters": {
+  "park": "🌿 Parkovi",
+  "tree": "🌳 Stabla"
+ }
+}

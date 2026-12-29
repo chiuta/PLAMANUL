@@ -1,0 +1,55 @@
+{
+ "tagline": "公园和古树名木",
+ "singular": "绿地",
+ "fields": {
+  "leisure": "类型",
+  "denotation": "地位",
+  "species": "树种",
+  "circumference": "树围（米）",
+  "start_date": "年代",
+  "wheelchair": "轮椅通行",
+  "opening_hours": "开放时间"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "damaged": "🪓 受损",
+  "closed": "⛔ 关闭"
+ },
+ "landing": {
+  "headline": "今天去哪儿透透气？",
+  "lead": "罗马尼亚的公园和纪念树（按 OpenStreetMap 标注），附用户报告。",
+  "cards": [
+   [
+    "🌳",
+    "名木",
+    "地图上标为纪念物的树木，附已知树种。"
+   ],
+   [
+    "🪓",
+    "发现问题？",
+    "报告受损或关闭的地点。"
+   ]
+  ],
+  "faq": [
+   [
+    "树木名单是官方的吗？",
+    "不是。来自 OpenStreetMap。法律保护地位请向环保部门查询。"
+   ],
+   [
+    "报告会通知有关部门吗？",
+    "不会。只有应用用户能看到。非法砍伐请向有关部门举报；紧急情况请拨打 112。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "park": "公园",
+  "natural_monument": "自然纪念物"
+ },
+ "filters": {
+  "park": "🌿 公园",
+  "tree": "🌳 树木"
+ }
+}

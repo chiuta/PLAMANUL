@@ -1,0 +1,55 @@
+{
+ "tagline": "parchi e alberi monumentali",
+ "singular": "Area verde",
+ "fields": {
+  "leisure": "Tipo",
+  "denotation": "Stato di tutela",
+  "species": "Specie",
+  "circumference": "Circonferenza (m)",
+  "start_date": "Datazione",
+  "wheelchair": "Accesso in carrozzina",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ Tutto bene",
+  "damaged": "🪓 Danneggiato",
+  "closed": "⛔ Chiuso"
+ },
+ "landing": {
+  "headline": "Dove posso respirare oggi?",
+  "lead": "Parchi e alberi monumentali in Romania, come indicati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🌳",
+    "Alberi notevoli",
+    "Quelli mappati come monumenti, con la specie dove nota."
+   ],
+   [
+    "🪓",
+    "Hai visto un problema?",
+    "Segnala un luogo danneggiato o chiuso."
+   ]
+  ],
+  "faq": [
+   [
+    "L’elenco degli alberi è ufficiale?",
+    "No. Viene da OpenStreetMap. Per lo stato legale, chiedi all’autorità ambientale."
+   ],
+   [
+    "La segnalazione avvisa le autorità?",
+    "No. La vedono solo gli utenti dell’app. Segnala i tagli illegali alle autorità; in emergenza chiama il 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "park": "parco",
+  "natural_monument": "monumento naturale"
+ },
+ "filters": {
+  "park": "🌿 Parchi",
+  "tree": "🌳 Alberi"
+ }
+}

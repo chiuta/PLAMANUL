@@ -1,0 +1,55 @@
+{
+ "tagline": "parqe dhe pemë monumentale",
+ "singular": "Vend i gjelbër",
+ "fields": {
+  "leisure": "Lloji",
+  "denotation": "Statusi",
+  "species": "Lloji i pemës",
+  "circumference": "Perimetri (m)",
+  "start_date": "Datohet",
+  "wheelchair": "Qasje me karrocë",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ Në rregull",
+  "damaged": "🪓 I dëmtuar",
+  "closed": "⛔ Mbyllur"
+ },
+ "landing": {
+  "headline": "Ku mund të marr frymë sot?",
+  "lead": "Parqe dhe pemë monumentale në Rumani, siç janë shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🌳",
+    "Pemë të veçanta",
+    "Ato të hartuara si monumente, me llojin aty ku njihet."
+   ],
+   [
+    "🪓",
+    "Pe ndonjë problem?",
+    "Raporto një vend të dëmtuar ose të mbyllur."
+   ]
+  ],
+  "faq": [
+   [
+    "A është zyrtare lista e pemëve?",
+    "Jo. Vjen nga OpenStreetMap. Për statusin ligjor, pyet autoritetin e mjedisit."
+   ],
+   [
+    "A i njofton raporti autoritetet?",
+    "Jo. E shohin vetëm përdoruesit e aplikacionit. Prerjet e paligjshme raportoji te autoritetet; në urgjenca telefono 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "park": "park",
+  "natural_monument": "monument natyre"
+ },
+ "filters": {
+  "park": "🌿 Parqe",
+  "tree": "🌳 Pemë"
+ }
+}

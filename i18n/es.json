@@ -1,0 +1,55 @@
+{
+ "tagline": "parques y árboles monumentales",
+ "singular": "Zona verde",
+ "fields": {
+  "leisure": "Tipo",
+  "denotation": "Categoría",
+  "species": "Especie",
+  "circumference": "Circunferencia (m)",
+  "start_date": "Data de",
+  "wheelchair": "Acceso en silla de ruedas",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Bien",
+  "damaged": "🪓 Dañado",
+  "closed": "⛔ Cerrado"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo respirar hoy?",
+  "lead": "Parques y árboles monumentales de Rumanía, según las etiquetas de OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "🌳",
+    "Árboles singulares",
+    "Los cartografiados como monumentos, con la especie cuando se conoce."
+   ],
+   [
+    "🪓",
+    "¿Has visto un problema?",
+    "Informa de un lugar dañado o cerrado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿La lista de árboles es oficial?",
+    "No. Viene de OpenStreetMap. Para la situación legal, consulta a la autoridad medioambiental."
+   ],
+   [
+    "¿Un aviso alerta a las autoridades?",
+    "No. Solo lo ven los usuarios de la app. Denuncia las talas ilegales a las autoridades; en emergencias llama al 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "park": "parque",
+  "natural_monument": "monumento natural"
+ },
+ "filters": {
+  "park": "🌿 Parques",
+  "tree": "🌳 Árboles"
+ }
+}

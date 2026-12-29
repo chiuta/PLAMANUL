@@ -1,0 +1,55 @@
+{
+ "tagline": "parkoj kaj monumentaj arboj",
+ "singular": "Verda loko",
+ "fields": {
+  "leisure": "Speco",
+  "denotation": "Statuso",
+  "species": "Specio",
+  "circumference": "Cirkonferenco (m)",
+  "start_date": "Datiĝo",
+  "wheelchair": "Rulseĝa aliro",
+  "opening_hours": "Horaro"
+ },
+ "reports": {
+  "ok": "✅ En ordo",
+  "damaged": "🪓 Difektita",
+  "closed": "⛔ Fermita"
+ },
+ "landing": {
+  "headline": "Kie mi povas libere spiri hodiaŭ?",
+  "lead": "Parkoj kaj monumentaj arboj en Rumanio, kiel markite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🌳",
+    "Rimarkindaj arboj",
+    "Tiuj mapigitaj kiel monumentoj, kun specio kie konata."
+   ],
+   [
+    "🪓",
+    "Ĉu vi vidis problemon?",
+    "Raportu difektitan aŭ fermitan lokon."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la listo de arboj estas oficiala?",
+    "Ne. Ĝi venas el OpenStreetMap. Pri la jura statuso demandu la median aŭtoritaton."
+   ],
+   [
+    "Ĉu raporto alarmas la aŭtoritatojn?",
+    "Ne. Nur uzantoj de la aplikaĵo vidas ĝin. Kontraŭleĝan arbohakadon raportu al la aŭtoritatoj; en krizo voku 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "park": "parko",
+  "natural_monument": "natura monumento"
+ },
+ "filters": {
+  "park": "🌿 Parkoj",
+  "tree": "🌳 Arboj"
+ }
+}

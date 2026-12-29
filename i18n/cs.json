@@ -1,0 +1,55 @@
+{
+ "tagline": "parky a památné stromy",
+ "singular": "Zelené místo",
+ "fields": {
+  "leisure": "Typ",
+  "denotation": "Status",
+  "species": "Druh",
+  "circumference": "Obvod (m)",
+  "start_date": "Datováno",
+  "wheelchair": "Přístup na vozíku",
+  "opening_hours": "Otevírací doba"
+ },
+ "reports": {
+  "ok": "✅ V pořádku",
+  "damaged": "🪓 Poškozené",
+  "closed": "⛔ Zavřeno"
+ },
+ "landing": {
+  "headline": "Kde se dnes můžu nadechnout?",
+  "lead": "Parky a památné stromy v Rumunsku podle značení v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "🌳",
+    "Pozoruhodné stromy",
+    "Ty zmapované jako památné, s druhem, pokud je znám."
+   ],
+   [
+    "🪓",
+    "Vidíte problém?",
+    "Nahlaste poškozené nebo zavřené místo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je seznam stromů oficiální?",
+    "Ne. Pochází z OpenStreetMap. Právní status si ověřte u úřadu ochrany životního prostředí."
+   ],
+   [
+    "Upozorní hlášení úřady?",
+    "Ne. Vidí ho jen uživatelé aplikace. Nezákonné kácení ohlaste úřadům; v tísni volejte 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "park": "park",
+  "natural_monument": "přírodní památka"
+ },
+ "filters": {
+  "park": "🌿 Parky",
+  "tree": "🌳 Stromy"
+ }
+}

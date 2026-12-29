@@ -1,0 +1,55 @@
+{
+ "tagline": "parki i pomnikowe drzewa",
+ "singular": "Zielone miejsce",
+ "fields": {
+  "leisure": "Typ",
+  "denotation": "Status",
+  "species": "Gatunek",
+  "circumference": "Obwód (m)",
+  "start_date": "Datowanie",
+  "wheelchair": "Dostęp dla wózków",
+  "opening_hours": "Godziny"
+ },
+ "reports": {
+  "ok": "✅ W porządku",
+  "damaged": "🪓 Zniszczone",
+  "closed": "⛔ Zamknięte"
+ },
+ "landing": {
+  "headline": "Gdzie dziś odetchnąć?",
+  "lead": "Parki i pomnikowe drzewa w Rumunii, tak jak oznaczono je w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🌳",
+    "Niezwykłe drzewa",
+    "Te oznaczone na mapie jako pomniki, z gatunkiem, jeśli znany."
+   ],
+   [
+    "🪓",
+    "Widzisz problem?",
+    "Zgłoś zniszczone lub zamknięte miejsce."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy lista drzew jest oficjalna?",
+    "Nie. Pochodzi z OpenStreetMap. Status prawny sprawdź w urzędzie ochrony środowiska."
+   ],
+   [
+    "Czy zgłoszenie alarmuje władze?",
+    "Nie. Widzą je tylko użytkownicy aplikacji. Nielegalną wycinkę zgłaszaj władzom; w nagłych przypadkach dzwoń pod 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "park": "park",
+  "natural_monument": "pomnik przyrody"
+ },
+ "filters": {
+  "park": "🌿 Parki",
+  "tree": "🌳 Drzewa"
+ }
+}

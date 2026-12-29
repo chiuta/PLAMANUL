@@ -1,0 +1,55 @@
+{
+ "tagline": "parklar ve anıt ağaçlar",
+ "singular": "Yeşil nokta",
+ "fields": {
+  "leisure": "Tür",
+  "denotation": "Statü",
+  "species": "Tür (bitki)",
+  "circumference": "Çevre (m)",
+  "start_date": "Tarihi",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "opening_hours": "Saatler"
+ },
+ "reports": {
+  "ok": "✅ Sorun yok",
+  "damaged": "🪓 Hasarlı",
+  "closed": "⛔ Kapalı"
+ },
+ "landing": {
+  "headline": "Bugün nerede nefes alırım?",
+  "lead": "Romanya'daki parklar ve anıt ağaçlar; OpenStreetMap'te etiketlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🌳",
+    "Dikkat çekici ağaçlar",
+    "Haritada anıt olarak işlenenler, biliniyorsa türleriyle."
+   ],
+   [
+    "🪓",
+    "Sorun mu gördün?",
+    "Hasarlı ya da kapalı bir yeri bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Ağaç listesi resmî mi?",
+    "Hayır. OpenStreetMap'ten gelir. Yasal statü için çevre kurumuna danış."
+   ],
+   [
+    "Bildirim yetkilileri uyarır mı?",
+    "Hayır. Yalnızca uygulama kullanıcıları görür. Kaçak kesimi yetkililere bildir; acil durumda 112'yi ara."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "park": "park",
+  "natural_monument": "tabiat anıtı"
+ },
+ "filters": {
+  "park": "🌿 Parklar",
+  "tree": "🌳 Ağaçlar"
+ }
+}

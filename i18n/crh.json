@@ -1,0 +1,55 @@
+{
+ "tagline": "parklar ve abidevî terekler",
+ "singular": "Yeşil yer",
+ "fields": {
+  "leisure": "Çeşit",
+  "denotation": "Statusı",
+  "species": "Türü",
+  "circumference": "Çevresi (m)",
+  "start_date": "Tarihı",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Yahşı",
+  "damaged": "🪓 Zararlanğan",
+  "closed": "⛔ Qapalı"
+ },
+ "landing": {
+  "headline": "Bugün qayda nefes alayım?",
+  "lead": "Romaniyada parklar ve abidevî terekler, OpenStreetMap'te belgilengeni kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🌳",
+    "Diqqatqa lâyıq terekler",
+    "Haritada abide olaraq belgilengenleri, belli olsa türünen."
+   ],
+   [
+    "🪓",
+    "Problema kördiñmi?",
+    "Zararlanğan yaki qapalı yerni bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Terekler cedveli resmiymi?",
+    "Yoq. O, OpenStreetMap'ten kele. Qanuniy status içün etraf muit idaresinden sora."
+   ],
+   [
+    "Haber akimiyetni haberdar etemi?",
+    "Yoq. Onı tek programma qullanıcıları köre. Qanunsız kesüvni akimiyetke bildir; aşığıç halda 112-ge telefon et."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "park": "park",
+  "natural_monument": "tabiat abidesi"
+ },
+ "filters": {
+  "park": "🌿 Parklar",
+  "tree": "🌳 Terekler"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "parques e árvores monumentais",
+ "singular": "Espaço verde",
+ "fields": {
+  "leisure": "Tipo",
+  "denotation": "Estatuto",
+  "species": "Espécie",
+  "circumference": "Perímetro (m)",
+  "start_date": "Data",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "opening_hours": "Horário"
+ },
+ "reports": {
+  "ok": "✅ Tudo bem",
+  "damaged": "🪓 Danificado",
+  "closed": "⛔ Fechado"
+ },
+ "landing": {
+  "headline": "Onde posso respirar hoje?",
+  "lead": "Parques e árvores monumentais na Roménia, tal como marcados no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "🌳",
+    "Árvores notáveis",
+    "As marcadas como monumentos, com a espécie quando conhecida."
+   ],
+   [
+    "🪓",
+    "Viste um problema?",
+    "Reporta um local danificado ou fechado."
+   ]
+  ],
+  "faq": [
+   [
+    "A lista de árvores é oficial?",
+    "Não. Vem do OpenStreetMap. Para o estatuto legal, consulta a autoridade ambiental."
+   ],
+   [
+    "Um reporte alerta as autoridades?",
+    "Não. Só os utilizadores da aplicação o veem. Denuncia abates ilegais às autoridades; em emergências, liga 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "park": "parque",
+  "natural_monument": "monumento natural"
+ },
+ "filters": {
+  "park": "🌿 Parques",
+  "tree": "🌳 Árvores"
+ }
+}
