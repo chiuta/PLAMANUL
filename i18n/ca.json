@@ -1,0 +1,55 @@
+{
+ "tagline": "parcs i arbres monumentals",
+ "singular": "Espai verd",
+ "fields": {
+  "leisure": "Tipus",
+  "denotation": "Estat",
+  "species": "Espècie",
+  "circumference": "Circumferència (m)",
+  "start_date": "Època",
+  "wheelchair": "Accés amb cadira de rodes",
+  "opening_hours": "Horari"
+ },
+ "reports": {
+  "ok": "✅ En ordre",
+  "damaged": "🪓 Malmès",
+  "closed": "⛔ Tancat"
+ },
+ "landing": {
+  "headline": "On respiro avui?",
+  "lead": "Parcs i arbres monumentals de Romania, tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🌳",
+    "Arbres notables",
+    "Arbres cartografiats com a monuments, amb l'espècie si es coneix."
+   ],
+   [
+    "🪓",
+    "Heu vist un problema?",
+    "Informeu d'una zona malmesa o tancada."
+   ]
+  ],
+  "faq": [
+   [
+    "La llista d'arbres és oficial?",
+    "No. Ve d'OpenStreetMap. Per l'estatus legal, pregunteu a l'autoritat ambiental."
+   ],
+   [
+    "L'avís alerta les autoritats?",
+    "No. Només el veuen els usuaris de l'aplicació. Denuncieu les tales il·legals a les autoritats; en cas d'urgència, truqueu al 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "park": "parc",
+  "natural_monument": "monument natural"
+ },
+ "filters": {
+  "park": "🌿 Parcs",
+  "tree": "🌳 Arbres"
+ }
+}
