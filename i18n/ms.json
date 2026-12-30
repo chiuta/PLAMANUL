@@ -1,0 +1,55 @@
+{
+ "tagline": "taman dan pokok warisan",
+ "singular": "Kawasan hijau",
+ "fields": {
+  "leisure": "Jenis",
+  "denotation": "Keadaan",
+  "species": "Spesies",
+  "circumference": "Lilitan (m)",
+  "start_date": "Tempoh",
+  "wheelchair": "Akses kerusi roda",
+  "opening_hours": "Waktu operasi"
+ },
+ "reports": {
+  "ok": "✅ Baik",
+  "damaged": "🪓 Rosak",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Di mana hendak menghirup udara hari ini?",
+  "lead": "Taman dan pokok warisan di Romania, seperti ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "🌳",
+    "Pokok yang menarik",
+    "Pokok yang dipetakan sebagai monumen, dengan spesies jika diketahui."
+   ],
+   [
+    "🪓",
+    "Nampak masalah?",
+    "Laporkan kawasan yang rosak atau ditutup."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah senarai pokok itu rasmi?",
+    "Tidak. Ia daripada OpenStreetMap. Untuk status undang-undang, tanya pihak berkuasa alam sekitar."
+   ],
+   [
+    "Adakah laporan memaklumkan pihak berkuasa?",
+    "Tidak. Hanya pengguna aplikasi melihatnya. Laporkan penebangan haram kepada pihak berkuasa; dalam kecemasan telefon 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "park": "taman",
+  "natural_monument": "monumen alam"
+ },
+ "filters": {
+  "park": "🌿 Taman",
+  "tree": "🌳 Pokok"
+ }
+}

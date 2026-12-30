@@ -7,7 +7,7 @@
   "color": "#1b5e20",
   "data": "https://chiuta.ro/vatra-date/plamanul/",
   "tag": "vatra-plamanul",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "fields": {
     "leisure": "Tip",
     "denotation": "Statut",
