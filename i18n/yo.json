@@ -1,0 +1,55 @@
+{
+ "tagline": "àwọn páàkì àti igi ìrántí ńlá",
+ "singular": "Ibi aláwọ̀ ewé",
+ "fields": {
+  "leisure": "Irú",
+  "denotation": "Ipò rẹ̀",
+  "species": "Ẹ̀yà",
+  "circumference": "Ìyípo (m)",
+  "start_date": "Ọjọ́ ìkọsílẹ̀",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "opening_hours": "Àwọn wákàtí"
+ },
+ "reports": {
+  "ok": "✅ Ó dára",
+  "damaged": "🪓 Ó bàjẹ́",
+  "closed": "⛔ Ó ti pa"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè mí atẹ́gùn tútù lónìí?",
+  "lead": "Àwọn páàkì àti igi ìrántí ńlá ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🌳",
+    "Àwọn igi pàtàkì",
+    "Àwọn tí a fi sórí máàpù gẹ́gẹ́ bí ohun ìrántí, pẹ̀lú ẹ̀yà wọn níbi tí a mọ̀."
+   ],
+   [
+    "🪓",
+    "Ṣé o rí ìṣòro kan?",
+    "Jábọ̀ ibi tó bàjẹ́ tàbí tó ti pa."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àkójọ igi náà jẹ́ ti ìjọba?",
+    "Rárá. Ó wá láti OpenStreetMap. Fún ipò òfin rẹ̀, ṣàyẹ̀wò lọ́dọ̀ aláṣẹ àyíká."
+   ],
+   [
+    "Ṣé ìjábọ̀ máa ń ta àwọn aláṣẹ lólobó?",
+    "Rárá. Àwọn olùmúlò áàpù nìkan ló ń rí i. Jábọ̀ gígé igi tí kò bófin mu fún àwọn aláṣẹ; ní pàjáwìrì, pe 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "park": "páàkì",
+  "natural_monument": "ohun ìrántí àdánidá"
+ },
+ "filters": {
+  "park": "🌿 Àwọn páàkì",
+  "tree": "🌳 Àwọn igi"
+ }
+}

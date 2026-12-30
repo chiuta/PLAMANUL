@@ -1,0 +1,55 @@
+{
+ "tagline": "bogʻlar va yodgorlik daraxtlar",
+ "singular": "Yashil maskan",
+ "fields": {
+  "leisure": "Turi",
+  "denotation": "Holati",
+  "species": "Turi (biologik)",
+  "circumference": "Aylanasi (m)",
+  "start_date": "Sanasi",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "opening_hours": "Ish vaqti"
+ },
+ "reports": {
+  "ok": "✅ Yaxshi",
+  "damaged": "🪓 Shikastlangan",
+  "closed": "⛔ Yopiq"
+ },
+ "landing": {
+  "headline": "Bugun qayerda toza havodan nafas olsam boʻladi?",
+  "lead": "Ruminiyadagi bogʻlar va yodgorlik daraxtlar, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlar xabarlari.",
+  "cards": [
+   [
+    "🌳",
+    "Ajoyib daraxtlar",
+    "Tabiat yodgorligi sifatida xaritaga kiritilganlari, maʼlum boʻlsa turi bilan."
+   ],
+   [
+    "🪓",
+    "Muammo koʻrdingizmi?",
+    "Shikastlangan yoki yopiq maskan haqida xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Daraxtlar roʻyxati rasmiymi?",
+    "Yoʻq. U OpenStreetMapʼdan olingan. Huquqiy maqomni atrof-muhit organidan aniqlang."
+   ],
+   [
+    "Xabar rasmiylarni ogohlantiradimi?",
+    "Yoʻq. Uni faqat ilova foydalanuvchilari koʻradi. Noqonuniy daraxt kesish haqida rasmiylarga xabar bering; favqulodda holatda 112 ga qoʻngʻiroq qiling."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "park": "bogʻ",
+  "natural_monument": "tabiat yodgorligi"
+ },
+ "filters": {
+  "park": "🌿 Bogʻlar",
+  "tree": "🌳 Daraxtlar"
+ }
+}

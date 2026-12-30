@@ -1,0 +1,55 @@
+{
+ "tagline": "beero dadweyne iyo geedo taariikhi ah",
+ "singular": "Goob cagaaran",
+ "fields": {
+  "leisure": "Nooca",
+  "denotation": "Xaaladda",
+  "species": "Nooca geedka",
+  "circumference": "Wareegga (m)",
+  "start_date": "Taariikhda",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "opening_hours": "Saacadaha"
+ },
+ "reports": {
+  "ok": "✅ Waa fiican yahay",
+  "damaged": "🪓 Dhaawacan",
+  "closed": "⛔ Wuu xiran yahay"
+ },
+ "landing": {
+  "headline": "Xaggee maanta ku neefsan karaa?",
+  "lead": "Beeraha dadweynaha iyo geedaha taariikhiga ah ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🌳",
+    "Geedo caan ah",
+    "Kuwa loo calaamadiyay taallo ahaan, leh nooca meesha la yaqaan."
+   ],
+   [
+    "🪓",
+    "Dhibaato ma aragtay?",
+    "Soo sheeg goob dhaawacan ama xiran."
+   ]
+  ],
+  "faq": [
+   [
+    "Liiska geeduhu ma rasmi baa?",
+    "Maya. Wuxuu ka yimaadaa OpenStreetMap. Xaaladda sharciga ah, ka hubi maamulka deegaanka."
+   ],
+   [
+    "Warbixintu ma digtaa maamulka?",
+    "Maya. Kaliya isticmaalayaasha app-ka ayaa arka. Goynta sharci-darrada ah u soo sheeg maamulka; xaalad degdeg ah wac 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "park": "beer dadweyne",
+  "natural_monument": "xus dabiici ah"
+ },
+ "filters": {
+  "park": "🌿 Beeraha",
+  "tree": "🌳 Geedo"
+ }
+}

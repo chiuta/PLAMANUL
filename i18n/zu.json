@@ -1,0 +1,55 @@
+{
+ "tagline": "amapaki nezihlahla eziyigugu",
+ "singular": "Indawo eluhlaza",
+ "fields": {
+  "leisure": "Uhlobo",
+  "denotation": "Isimo",
+  "species": "Uhlobo lwesitshalo",
+  "circumference": "Umjikelezo (m)",
+  "start_date": "Usuku olulinganiselwe",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "opening_hours": "Amahora"
+ },
+ "reports": {
+  "ok": "✅ Kulungile",
+  "damaged": "🪓 Kulimele",
+  "closed": "⛔ Kuvaliwe"
+ },
+ "landing": {
+  "headline": "Ngingaphefumulaphi umoya omuhle namuhla?",
+  "lead": "Amapaki nezihlahla eziyigugu eRomania, njengoba kumakiwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🌳",
+    "Izihlahla eziphawulekayo",
+    "Lezo ezimakwe njengezikhumbuzo zemvelo, nohlobo lwazo lapho lwaziwa."
+   ],
+   [
+    "🪓",
+    "Ubone inkinga?",
+    "Bika indawo elimele noma evaliwe."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe uhlu lwezihlahla lusemthethweni?",
+    "Cha. Luvela ku-OpenStreetMap. Ngesimo esisemthethweni, buza isiphathimandla sezemvelo."
+   ],
+   [
+    "Ingabe umbiko uyazazisa iziphathimandla?",
+    "Cha. Abasebenzisi be-app kuphela abawubonayo. Bika ukugawulwa okungekho emthethweni eziphathimandleni; ezimweni eziphuthumayo shayela u-112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "park": "ipaki",
+  "natural_monument": "isikhumbuzo semvelo"
+ },
+ "filters": {
+  "park": "🌿 Amapaki",
+  "tree": "🌳 Izihlahla"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "park û darên abîdeyî",
+ "singular": "Cihê kesk",
+ "fields": {
+  "leisure": "Cure",
+  "denotation": "Rewş",
+  "species": "Cure",
+  "circumference": "Dorhêl (m)",
+  "start_date": "Dîrok",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "opening_hours": "Demjimêr"
+ },
+ "reports": {
+  "ok": "✅ Baş e",
+  "damaged": "🪓 Xerabûyî",
+  "closed": "⛔ Girtî"
+ },
+ "landing": {
+  "headline": "Îro ez li ku dikarim bêhnê bistînim?",
+  "lead": "Park û darên abîdeyî yên li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🌳",
+    "Darên balkêş",
+    "Yên ku wek abîde hatine nîşankirin, bi cureyê wan li cihên naskirî."
+   ],
+   [
+    "🪓",
+    "Te pirsgirêkek dît?",
+    "Cihekî xerabûyî an girtî ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Lîsteya daran fermî ye?",
+    "Na. Ew ji OpenStreetMap tê. Ji bo statuya qanûnî, bi saziya jîngehê re kontrol bike."
+   ],
+   [
+    "Ragihandin rayedaran agahdar dike?",
+    "Na. Tenê bikarhênerên sepanê wê dibînin. Birîna daran a neqanûnî ji rayedaran re ragihîne; di rewşên awarte de telefonî 112 bike."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "park": "park",
+  "natural_monument": "abîdeya xwezayî"
+ },
+ "filters": {
+  "park": "🌿 Park",
+  "tree": "🌳 Dar"
+ }
+}

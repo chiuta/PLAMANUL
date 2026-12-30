@@ -1,0 +1,55 @@
+{
+ "tagline": "almenningsgarðar og merkistré",
+ "singular": "Grænn reitur",
+ "fields": {
+  "leisure": "Tegund",
+  "denotation": "Ástand",
+  "species": "Tegund",
+  "circumference": "Ummál (m)",
+  "start_date": "Dagsett",
+  "wheelchair": "Hjólastólaaðgengi",
+  "opening_hours": "Opnunartími"
+ },
+ "reports": {
+  "ok": "✅ Í lagi",
+  "damaged": "🪓 Skemmt",
+  "closed": "⛔ Lokað"
+ },
+ "landing": {
+  "headline": "Hvar get ég andað að mér fersku lofti í dag?",
+  "lead": "Almenningsgarðar og merkistré í Rúmeníu, eins og þau eru merkt í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🌳",
+    "Merkileg tré",
+    "Þau sem eru skráð sem náttúruvætti, með tegund þar sem hún er þekkt."
+   ],
+   [
+    "🪓",
+    "Sástu vandamál?",
+    "Tilkynntu skemmdan eða lokaðan stað."
+   ]
+  ],
+  "faq": [
+   [
+    "Er trjálistinn opinber?",
+    "Nei. Hann kemur úr OpenStreetMap. Um lagalega stöðu skaltu spyrja umhverfisyfirvöld."
+   ],
+   [
+    "Fá yfirvöld tilkynninguna?",
+    "Nei. Aðeins notendur appsins sjá hana. Tilkynntu ólöglegt skógarhögg til yfirvalda; í neyð hringdu í 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "park": "garður",
+  "natural_monument": "náttúruvætti"
+ },
+ "filters": {
+  "park": "🌿 Garðar",
+  "tree": "🌳 Tré"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "parques e árbores monumentais",
+ "singular": "Punto verde",
+ "fields": {
+  "leisure": "Tipo",
+  "denotation": "Estado",
+  "species": "Especie",
+  "circumference": "Circunferencia (m)",
+  "start_date": "Datación",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Ben",
+  "damaged": "🪓 Danado",
+  "closed": "⛔ Pechado"
+ },
+ "landing": {
+  "headline": "Onde podo respirar hoxe?",
+  "lead": "Parques e árbores monumentais de Romanía, segundo están etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🌳",
+    "Árbores senlleiras",
+    "As cartografadas como monumentos, coa especie onde se coñece."
+   ],
+   [
+    "🪓",
+    "Viches un problema?",
+    "Comunica un lugar danado ou pechado."
+   ]
+  ],
+  "faq": [
+   [
+    "É oficial a lista de árbores?",
+    "Non. Vén de OpenStreetMap. Para a situación legal, consulta a autoridade ambiental."
+   ],
+   [
+    "Un aviso alerta as autoridades?",
+    "Non. Só o ven as persoas que usan a aplicación. Denuncia as talas ilegais ante as autoridades; en emerxencias chama ao 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "park": "parque",
+  "natural_monument": "monumento natural"
+ },
+ "filters": {
+  "park": "🌿 Parques",
+  "tree": "🌳 Árbores"
+ }
+}

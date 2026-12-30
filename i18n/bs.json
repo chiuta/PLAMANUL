@@ -1,0 +1,55 @@
+{
+ "tagline": "parkovi i spomen-stabla",
+ "singular": "Zelena tačka",
+ "fields": {
+  "leisure": "Vrsta",
+  "denotation": "Stanje",
+  "species": "Vrsta",
+  "circumference": "Obim (m)",
+  "start_date": "Datirano",
+  "wheelchair": "Pristup za invalidska kolica",
+  "opening_hours": "Radno vrijeme"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "damaged": "🪓 Oštećeno",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje danas mogu udahnuti svježi zrak?",
+  "lead": "Parkovi i spomen-stabla u Rumuniji, kako su označeni u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🌳",
+    "Izuzetna stabla",
+    "Ona koja su ucrtana kao spomenici prirode, s vrstom gdje je poznata."
+   ],
+   [
+    "🪓",
+    "Uočili ste problem?",
+    "Prijavite oštećeno ili zatvoreno mjesto."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je spisak stabala služben?",
+    "Ne. Dolazi iz OpenStreetMap. Za pravni status provjerite kod organa za zaštitu okoliša."
+   ],
+   [
+    "Da li prijava upozorava nadležne?",
+    "Ne. Vide je samo korisnici aplikacije. Nezakonitu sječu prijavite nadležnima; u hitnim slučajevima nazovite 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "park": "park",
+  "natural_monument": "spomenik prirode"
+ },
+ "filters": {
+  "park": "🌿 Parkovi",
+  "tree": "🌳 Stabla"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "Parken a monumental Beem",
+ "singular": "Gréng Plaz",
+ "fields": {
+  "leisure": "Typ",
+  "denotation": "Status",
+  "species": "Aart",
+  "circumference": "Ëmfang (m)",
+  "start_date": "Datéiert",
+  "wheelchair": "Zougang mam Rollstull",
+  "opening_hours": "Ëffnungszäiten"
+ },
+ "reports": {
+  "ok": "✅ An der Rei",
+  "damaged": "🪓 Beschiedegt",
+  "closed": "⛔ Zou"
+ },
+ "landing": {
+  "headline": "Wou kann ech haut duerchotmen?",
+  "lead": "Parken a monumental Beem a Rumänien, wéi an OpenStreetMap agedroen, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🌳",
+    "Bemierkenswäert Beem",
+    "Déi, déi als Naturmonument kartéiert sinn, mat der Aart, wou bekannt."
+   ],
+   [
+    "🪓",
+    "E Problem gesinn?",
+    "Mellt eng beschiedegt oder zou Plaz."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass d'Lëscht vun de Beem offiziell?",
+    "Nee. Si kënnt aus OpenStreetMap. Fir de legale Status frot bei der Ëmweltbehörd no."
+   ],
+   [
+    "Alarméiert eng Meldung d'Autoritéiten?",
+    "Nee. Nëmmen d'Benotzer vun der App gesinn se. Mellt illegaalt Holzfällen den Autoritéiten; an Noutfäll rufft den 112 un."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "park": "Park",
+  "natural_monument": "Naturmonument"
+ },
+ "filters": {
+  "park": "🌿 Parken",
+  "tree": "🌳 Beem"
+ }
+}

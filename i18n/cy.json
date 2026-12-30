@@ -1,0 +1,55 @@
+{
+ "tagline": "parciau a choed hynod",
+ "singular": "Man gwyrdd",
+ "fields": {
+  "leisure": "Math",
+  "denotation": "Statws",
+  "species": "Rhywogaeth",
+  "circumference": "Cylchedd (m)",
+  "start_date": "Dyddiad",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "opening_hours": "Oriau"
+ },
+ "reports": {
+  "ok": "✅ Iawn",
+  "damaged": "🪓 Wedi'i ddifrodi",
+  "closed": "⛔ Ar gau"
+ },
+ "landing": {
+  "headline": "Ble alla i anadlu heddiw?",
+  "lead": "Parciau a choed hynod yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🌳",
+    "Coed nodedig",
+    "Y rhai a fapiwyd fel henebion, gyda'r rhywogaeth lle mae'n hysbys."
+   ],
+   [
+    "🪓",
+    "Wedi gweld problem?",
+    "Rhowch wybod am fan wedi'i ddifrodi neu ar gau."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r rhestr goed yn swyddogol?",
+    "Nac ydy. Daw o OpenStreetMap. Am statws cyfreithiol, holwch yr awdurdod amgylcheddol."
+   ],
+   [
+    "Ydy adroddiad yn rhybuddio'r awdurdodau?",
+    "Nac ydy. Dim ond defnyddwyr yr ap sy'n ei weld. Rhowch wybod i'r awdurdodau am dorri coed anghyfreithlon; mewn argyfwng ffoniwch 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "park": "parc",
+  "natural_monument": "heneb naturiol"
+ },
+ "filters": {
+  "park": "🌿 Parciau",
+  "tree": "🌳 Coed"
+ }
+}

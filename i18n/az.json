@@ -1,0 +1,55 @@
+{
+ "tagline": "parklar və abidə ağaclar",
+ "singular": "Yaşıl guşə",
+ "fields": {
+  "leisure": "Növ",
+  "denotation": "Status",
+  "species": "Bitki növü",
+  "circumference": "Gövdənin çevrəsi (m)",
+  "start_date": "Tarix",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Qaydasındadır",
+  "damaged": "🪓 Zədələnib",
+  "closed": "⛔ Bağlıdır"
+ },
+ "landing": {
+  "headline": "Bu gün harada nəfəs ala bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi parklar və abidə ağaclar, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "🌳",
+    "Diqqətəlayiq ağaclar",
+    "Abidə kimi xəritəyə salınanlar, məlum olduqda ağacın növü ilə."
+   ],
+   [
+    "🪓",
+    "Problem görmüsünüz?",
+    "Zədələnmiş və ya bağlı guşə barədə bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Ağacların siyahısı rəsmidirmi?",
+    "Xeyr. O, OpenStreetMap-dən götürülür. Hüquqi statusu ətraf mühit orqanından yoxlayın."
+   ],
+   [
+    "Bildiriş səlahiyyətli orqanlara xəbər verirmi?",
+    "Xeyr. Onu yalnız tətbiq istifadəçiləri görür. Qanunsuz ağac kəsimini səlahiyyətli orqanlara bildirin; təcili hallarda 112-yə zəng edin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "park": "park",
+  "natural_monument": "təbiət abidəsi"
+ },
+ "filters": {
+  "park": "🌿 Parklar",
+  "tree": "🌳 Ağaclar"
+ }
+}

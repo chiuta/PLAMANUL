@@ -1,0 +1,55 @@
+{
+ "tagline": "parkeak eta zuhaitz monumentalak",
+ "singular": "Gune berdea",
+ "fields": {
+  "leisure": "Mota",
+  "denotation": "Egoera",
+  "species": "Espeziea",
+  "circumference": "Perimetroa (m)",
+  "start_date": "Datazioa",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "opening_hours": "Ordutegia"
+ },
+ "reports": {
+  "ok": "✅ Ondo",
+  "damaged": "🪓 Hondatuta",
+  "closed": "⛔ Itxita"
+ },
+ "landing": {
+  "headline": "Non har dezaket arnasa gaur?",
+  "lead": "Errumaniako parkeak eta zuhaitz monumentalak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🌳",
+    "Zuhaitz nabarmenak",
+    "Monumentu gisa mapatutakoak, espeziearekin ezagutzen denean."
+   ],
+   [
+    "🪓",
+    "Arazoren bat ikusi duzu?",
+    "Jakinarazi hondatutako edo itxitako gune bat."
+   ]
+  ],
+  "faq": [
+   [
+    "Zuhaitzen zerrenda ofiziala da?",
+    "Ez. OpenStreetMap-etik dator. Egoera legalerako, galdetu ingurumen-agintaritzari."
+   ],
+   [
+    "Jakinarazpen batek agintariak ohartarazten ditu?",
+    "Ez. Aplikazioaren erabiltzaileek bakarrik ikusten dute. Salatu legez kanpoko mozketak agintariei; larrialdietan deitu 112ra."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "park": "parkea",
+  "natural_monument": "monumentu naturala"
+ },
+ "filters": {
+  "park": "🌿 Parkeak",
+  "tree": "🌳 Zuhaitzak"
+ }
+}

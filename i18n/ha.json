@@ -1,0 +1,55 @@
+{
+ "tagline": "wuraren shakatawa da manyan bishiyoyin tarihi",
+ "singular": "Wurin kore",
+ "fields": {
+  "leisure": "Iri",
+  "denotation": "Matsayi",
+  "species": "Nau'in halitta",
+  "circumference": "Kewaye (m)",
+  "start_date": "Kwanan wata",
+  "wheelchair": "Shigar keken guragu",
+  "opening_hours": "Lokutan aiki"
+ },
+ "reports": {
+  "ok": "✅ Lafiya",
+  "damaged": "🪓 Ya lalace",
+  "closed": "⛔ A rufe"
+ },
+ "landing": {
+  "headline": "A ina zan shaƙi iska mai daɗi yau?",
+  "lead": "Wuraren shakatawa da bishiyoyin tarihi a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🌳",
+    "Bishiyoyi na musamman",
+    "Waɗanda aka sa a taswira a matsayin abin tarihi, tare da nau'insu inda aka sani."
+   ],
+   [
+    "🪓",
+    "Ka ga matsala?",
+    "Ba da rahoton wuri da ya lalace ko aka rufe."
+   ]
+  ],
+  "faq": [
+   [
+    "Shin jerin bishiyoyin na hukuma ne?",
+    "A'a. Daga OpenStreetMap yake. Don matsayin doka, tambayi hukumar kula da muhalli."
+   ],
+   [
+    "Shin rahoto yana sanar da hukuma?",
+    "A'a. Masu amfani da manhajar ne kawai ke gani. Kai rahoton sare bishiyoyi ba bisa doka ba ga hukuma; a lokacin gaggawa kira 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "park": "wurin shakatawa",
+  "natural_monument": "abin tarihi na halitta"
+ },
+ "filters": {
+  "park": "🌿 Wuraren shakatawa",
+  "tree": "🌳 Bishiyoyi"
+ }
+}
