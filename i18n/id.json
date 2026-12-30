@@ -1,0 +1,55 @@
+{
+ "tagline": "taman dan pohon monumental",
+ "singular": "Ruang hijau",
+ "fields": {
+  "leisure": "Jenis",
+  "denotation": "Status",
+  "species": "Spesies",
+  "circumference": "Lingkar (m)",
+  "start_date": "Bertanggal",
+  "wheelchair": "Akses kursi roda",
+  "opening_hours": "Jam buka"
+ },
+ "reports": {
+  "ok": "✅ Baik",
+  "damaged": "🪓 Rusak",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Di mana saya bisa menghirup udara segar hari ini?",
+  "lead": "Taman dan pohon monumental di Rumania, sebagaimana ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "🌳",
+    "Pohon istimewa",
+    "Yang dipetakan sebagai monumen, dengan spesies bila diketahui."
+   ],
+   [
+    "🪓",
+    "Melihat masalah?",
+    "Laporkan tempat yang rusak atau tutup."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah daftar pohonnya resmi?",
+    "Tidak. Berasal dari OpenStreetMap. Untuk status hukum, tanyakan otoritas lingkungan."
+   ],
+   [
+    "Apakah laporan memberi tahu pihak berwenang?",
+    "Tidak. Hanya pengguna aplikasi yang melihatnya. Laporkan penebangan liar ke pihak berwenang; dalam keadaan darurat telepon 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "park": "taman",
+  "natural_monument": "monumen alam"
+ },
+ "filters": {
+  "park": "🌿 Taman",
+  "tree": "🌳 Pohon"
+ }
+}
