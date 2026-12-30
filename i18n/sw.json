@@ -1,0 +1,55 @@
+{
+ "tagline": "bustani na miti ya kumbukumbu",
+ "singular": "Eneo la kijani",
+ "fields": {
+  "leisure": "Aina",
+  "denotation": "Hali",
+  "species": "Spishi",
+  "circumference": "Mzingo (m)",
+  "start_date": "Ya tarehe",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "opening_hours": "Saa za kazi"
+ },
+ "reports": {
+  "ok": "✅ Sawa",
+  "damaged": "🪓 Imeharibiwa",
+  "closed": "⛔ Imefungwa"
+ },
+ "landing": {
+  "headline": "Nipumzike wapi kwa hewa safi leo?",
+  "lead": "Bustani na miti ya kumbukumbu nchini Romania, kama ilivyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🌳",
+    "Miti ya kipekee",
+    "Ile iliyochorwa kama kumbukumbu, na spishi pale inapojulikana."
+   ],
+   [
+    "🪓",
+    "Umeona tatizo?",
+    "Ripoti mahali palipoharibika au kufungwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, orodha ya miti ni rasmi?",
+    "Hapana. Inatoka OpenStreetMap. Kwa hadhi ya kisheria, uliza mamlaka ya mazingira."
+   ],
+   [
+    "Je, ripoti inawaarifu wenye mamlaka?",
+    "Hapana. Watumiaji wa programu tu wanaiona. Ripoti ukataji haramu kwa mamlaka; katika dharura piga 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "park": "bustani",
+  "natural_monument": "kumbukumbu asilia"
+ },
+ "filters": {
+  "park": "🌿 Bustani",
+  "tree": "🌳 Miti"
+ }
+}
