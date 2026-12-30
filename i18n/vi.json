@@ -1,0 +1,55 @@
+{
+ "tagline": "công viên và cây di sản",
+ "singular": "Mảng xanh",
+ "fields": {
+  "leisure": "Loại",
+  "denotation": "Tình trạng",
+  "species": "Loài",
+  "circumference": "Chu vi (m)",
+  "start_date": "Niên đại",
+  "wheelchair": "Lối cho xe lăn",
+  "opening_hours": "Giờ mở cửa"
+ },
+ "reports": {
+  "ok": "✅ Ổn",
+  "damaged": "🪓 Bị hư hại",
+  "closed": "⛔ Đã đóng"
+ },
+ "landing": {
+  "headline": "Hôm nay hít thở ở đâu?",
+  "lead": "Công viên và cây di sản ở Romania, theo gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🌳",
+    "Cây đáng chú ý",
+    "Những cây được ghi là di tích, kèm tên loài nếu biết."
+   ],
+   [
+    "🪓",
+    "Thấy vấn đề?",
+    "Báo nơi bị hư hại hoặc đã đóng."
+   ]
+  ],
+  "faq": [
+   [
+    "Danh sách cây có chính thức không?",
+    "Không. Lấy từ OpenStreetMap. Về tình trạng pháp lý, hãy hỏi cơ quan môi trường."
+   ],
+   [
+    "Báo cáo có cảnh báo chính quyền không?",
+    "Không. Chỉ người dùng ứng dụng thấy. Hãy báo chặt phá trái phép cho chính quyền; khi khẩn cấp gọi 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "park": "công viên",
+  "natural_monument": "di tích thiên nhiên"
+ },
+ "filters": {
+  "park": "🌿 Công viên",
+  "tree": "🌳 Cây"
+ }
+}
