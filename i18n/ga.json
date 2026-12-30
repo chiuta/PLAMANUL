@@ -1,0 +1,55 @@
+{
+ "tagline": "páirceanna agus crainn shuntasacha",
+ "singular": "Spota glas",
+ "fields": {
+  "leisure": "Cineál",
+  "denotation": "Staid",
+  "species": "Speiceas",
+  "circumference": "Imlíne (m)",
+  "start_date": "Dátaithe",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "opening_hours": "Uaireanta"
+ },
+ "reports": {
+  "ok": "✅ Ceart",
+  "damaged": "🪓 Damáiste",
+  "closed": "⛔ Dúnta"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh mé anáil a tharraingt inniu?",
+  "lead": "Páirceanna agus crainn shuntasacha sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🌳",
+    "Crainn shuntasacha",
+    "Iad siúd atá mapáilte mar shéadchomharthaí, leis an speiceas áit a bhfuil sé ar eolas."
+   ],
+   [
+    "🪓",
+    "An bhfaca tú fadhb?",
+    "Tuairiscigh spota damáiste nó dúnta."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil liosta na gcrann oifigiúil?",
+    "Níl. Is ó OpenStreetMap é. Seiceáil an stádas dlíthiúil leis an údarás comhshaoil."
+   ],
+   [
+    "An gcuireann tuairisc na húdaráis ar an eolas?",
+    "Ní chuireann. Ní fheiceann ach úsáideoirí na haipe é. Tuairiscigh leagan mídhleathach do na húdaráis; in éigeandáil glaoigh ar 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "park": "páirc",
+  "natural_monument": "séadchomhartha nádúrtha"
+ },
+ "filters": {
+  "park": "🌿 Páirceanna",
+  "tree": "🌳 Crainn"
+ }
+}

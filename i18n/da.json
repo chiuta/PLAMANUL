@@ -1,0 +1,55 @@
+{
+ "tagline": "parker og mindesmærketræer",
+ "singular": "Grønt sted",
+ "fields": {
+  "leisure": "Type",
+  "denotation": "Status",
+  "species": "Art",
+  "circumference": "Omkreds (m)",
+  "start_date": "Dateret",
+  "wheelchair": "Kørestolsadgang",
+  "opening_hours": "Åbningstider"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "damaged": "🪓 Beskadiget",
+  "closed": "⛔ Lukket"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg trække vejret i dag?",
+  "lead": "Parker og fredede træer i Rumænien, som registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🌳",
+    "Bemærkelsesværdige træer",
+    "Dem, der er kortlagt som naturmindesmærker, med art, hvor den kendes."
+   ],
+   [
+    "🪓",
+    "Set et problem?",
+    "Indberet et beskadiget eller lukket sted."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listen over træer officiel?",
+    "Nej. Den kommer fra OpenStreetMap. Spørg miljømyndigheden om den juridiske status."
+   ],
+   [
+    "Får myndighederne besked om en indberetning?",
+    "Nej. Kun appens brugere ser den. Anmeld ulovlig fældning til myndighederne; ring 112 i nødstilfælde."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "park": "park",
+  "natural_monument": "naturmindesmærke"
+ },
+ "filters": {
+  "park": "🌿 Parker",
+  "tree": "🌳 Træer"
+ }
+}

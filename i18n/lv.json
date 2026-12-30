@@ -1,0 +1,55 @@
+{
+ "tagline": "parki un dižkoki",
+ "singular": "Zaļā vieta",
+ "fields": {
+  "leisure": "Tips",
+  "denotation": "Stāvoklis",
+  "species": "Suga",
+  "circumference": "Apkārtmērs (m)",
+  "start_date": "Datēts",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "opening_hours": "Darba laiks"
+ },
+ "reports": {
+  "ok": "✅ Kārtībā",
+  "damaged": "🪓 Bojāts",
+  "closed": "⛔ Slēgts"
+ },
+ "landing": {
+  "headline": "Kur šodien paelpot?",
+  "lead": "Parki un dižkoki Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🌳",
+    "Ievērojami koki",
+    "Koki, kas kartēti kā dabas pieminekļi, ar sugu, ja zināma."
+   ],
+   [
+    "🪓",
+    "Pamanīji problēmu?",
+    "Ziņo par bojātu vai slēgtu vietu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai koku saraksts ir oficiāls?",
+    "Nē. Tas ņemts no OpenStreetMap. Juridisko statusu noskaidro vides iestādē."
+   ],
+   [
+    "Vai ziņojums brīdina iestādes?",
+    "Nē. To redz tikai lietotnes lietotāji. Par nelikumīgu ciršanu ziņo iestādēm; ārkārtas gadījumā zvani 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "park": "parks",
+  "natural_monument": "dabas piemineklis"
+ },
+ "filters": {
+  "park": "🌿 Parki",
+  "tree": "🌳 Koki"
+ }
+}

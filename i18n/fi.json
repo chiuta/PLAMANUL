@@ -1,0 +1,55 @@
+{
+ "tagline": "puistot ja luonnonmuistomerkkipuut",
+ "singular": "Vihreä kohde",
+ "fields": {
+  "leisure": "Tyyppi",
+  "denotation": "Tila",
+  "species": "Laji",
+  "circumference": "Ympärysmitta (m)",
+  "start_date": "Ajoitettu",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "opening_hours": "Aukioloajat"
+ },
+ "reports": {
+  "ok": "✅ Kunnossa",
+  "damaged": "🪓 Vaurioitunut",
+  "closed": "⛔ Suljettu"
+ },
+ "landing": {
+  "headline": "Missä voi hengittää tänään?",
+  "lead": "Romanian puistot ja suojellut puut OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🌳",
+    "Merkittävät puut",
+    "Muistomerkeiksi kartoitetut puut, laji jos tiedossa."
+   ],
+   [
+    "🪓",
+    "Huomasitko ongelman?",
+    "Ilmoita vaurioituneesta tai suljetusta kohteesta."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko puuluettelo virallinen?",
+    "Ei. Se on OpenStreetMapista. Oikeudellinen asema kannattaa tarkistaa ympäristöviranomaiselta."
+   ],
+   [
+    "Saavatko viranomaiset ilmoituksen?",
+    "Eivät. Vain sovelluksen käyttäjät näkevät sen. Ilmoita laittomasta kaadosta viranomaisille; hätätilanteessa soita 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "park": "puisto",
+  "natural_monument": "luonnonmuistomerkki"
+ },
+ "filters": {
+  "park": "🌿 Puistot",
+  "tree": "🌳 Puut"
+ }
+}

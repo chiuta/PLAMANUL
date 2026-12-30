@@ -1,0 +1,55 @@
+{
+ "tagline": "parki in mogočna drevesa",
+ "singular": "Zeleni kotiček",
+ "fields": {
+  "leisure": "Vrsta",
+  "denotation": "Stanje",
+  "species": "Vrsta",
+  "circumference": "Obseg (m)",
+  "start_date": "Datirano",
+  "wheelchair": "Dostop z vozičkom",
+  "opening_hours": "Delovni čas"
+ },
+ "reports": {
+  "ok": "✅ V redu",
+  "damaged": "🪓 Poškodovano",
+  "closed": "⛔ Zaprto"
+ },
+ "landing": {
+  "headline": "Kje lahko danes zadihate?",
+  "lead": "Parki in zavarovana drevesa v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🌳",
+    "Izjemna drevesa",
+    "Drevesa, kartirana kot naravne vrednote, z vrsto, kjer je znana."
+   ],
+   [
+    "🪓",
+    "Ste opazili težavo?",
+    "Sporočite poškodovan ali zaprt kraj."
+   ]
+  ],
+  "faq": [
+   [
+    "Je seznam dreves uraden?",
+    "Ne. Izhaja iz OpenStreetMap. Pravni status preverite pri okoljskem organu."
+   ],
+   [
+    "Ali sporočilo opozori oblasti?",
+    "Ne. Vidijo ga le uporabniki aplikacije. Nezakonit posek prijavite oblastem; v nujnih primerih pokličite 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "park": "park",
+  "natural_monument": "naravni spomenik"
+ },
+ "filters": {
+  "park": "🌿 Parki",
+  "tree": "🌳 Drevesa"
+ }
+}

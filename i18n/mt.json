@@ -1,0 +1,55 @@
+{
+ "tagline": "ġonna u siġar monumentali",
+ "singular": "Post aħdar",
+ "fields": {
+  "leisure": "Tip",
+  "denotation": "Stat",
+  "species": "Speċi",
+  "circumference": "Ċirkonferenza (m)",
+  "start_date": "Datat",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "opening_hours": "Ħinijiet"
+ },
+ "reports": {
+  "ok": "✅ Tajjeb",
+  "damaged": "🪓 Bil-ħsara",
+  "closed": "⛔ Magħluq"
+ },
+ "landing": {
+  "headline": "Fejn nista’ nieħu nifs illum?",
+  "lead": "Ġonna u siġar monumentali fir-Rumanija, kif immarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🌳",
+    "Siġar notevoli",
+    "Dawk immappjati bħala monumenti, bl-ispeċi fejn magħrufa."
+   ],
+   [
+    "🪓",
+    "Rajt problema?",
+    "Irrapporta post bil-ħsara jew magħluq."
+   ]
+  ],
+  "faq": [
+   [
+    "Il-lista tas-siġar uffiċjali?",
+    "Le. Tiġi minn OpenStreetMap. Għall-istatus legali, staqsi lill-awtorità ambjentali."
+   ],
+   [
+    "Rapport iwissi lill-awtoritajiet?",
+    "Le. Jarawh biss l-utenti tal-app. Irrapporta qtugħ illegali lill-awtoritajiet; f’emerġenza ċempel 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "park": "ġnien",
+  "natural_monument": "monument naturali"
+ },
+ "filters": {
+  "park": "🌿 Ġonna",
+  "tree": "🌳 Siġar"
+ }
+}

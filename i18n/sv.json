@@ -1,0 +1,55 @@
+{
+ "tagline": "parker och minnesvärda träd",
+ "singular": "Grön plats",
+ "fields": {
+  "leisure": "Typ",
+  "denotation": "Status",
+  "species": "Art",
+  "circumference": "Omkrets (m)",
+  "start_date": "Daterat",
+  "wheelchair": "Rullstolsanpassat",
+  "opening_hours": "Öppettider"
+ },
+ "reports": {
+  "ok": "✅ Bra",
+  "damaged": "🪓 Skadat",
+  "closed": "⛔ Stängt"
+ },
+ "landing": {
+  "headline": "Var kan jag andas i dag?",
+  "lead": "Parker och skyddade träd i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🌳",
+    "Märkvärdiga träd",
+    "De som är kartlagda som naturminnen, med art där den är känd."
+   ],
+   [
+    "🪓",
+    "Sett ett problem?",
+    "Rapportera en skadad eller stängd plats."
+   ]
+  ],
+  "faq": [
+   [
+    "Är trädlistan officiell?",
+    "Nej. Den kommer från OpenStreetMap. Fråga miljömyndigheten om den rättsliga statusen."
+   ],
+   [
+    "Larmar en rapport myndigheterna?",
+    "Nej. Bara appens användare ser den. Anmäl olaglig avverkning till myndigheterna; ring 112 i nödfall."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "park": "park",
+  "natural_monument": "naturminne"
+ },
+ "filters": {
+  "park": "🌿 Parker",
+  "tree": "🌳 Träd"
+ }
+}

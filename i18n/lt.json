@@ -1,0 +1,55 @@
+{
+ "tagline": "parkai ir saugomi medžiai",
+ "singular": "Žalia vieta",
+ "fields": {
+  "leisure": "Tipas",
+  "denotation": "Būklė",
+  "species": "Rūšis",
+  "circumference": "Apimtis (m)",
+  "start_date": "Datuota",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "opening_hours": "Darbo laikas"
+ },
+ "reports": {
+  "ok": "✅ Gerai",
+  "damaged": "🪓 Apgadinta",
+  "closed": "⛔ Uždaryta"
+ },
+ "landing": {
+  "headline": "Kur šiandien įkvėpti gryno oro?",
+  "lead": "Parkai ir saugomi medžiai Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🌳",
+    "Įspūdingi medžiai",
+    "Gamtos paminklais sužymėti medžiai su rūšimi, kur žinoma."
+   ],
+   [
+    "🪓",
+    "Pastebėjote problemą?",
+    "Praneškite apie apgadintą ar uždarytą vietą."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar medžių sąrašas oficialus?",
+    "Ne. Jis iš OpenStreetMap. Teisinį statusą pasitikslinkite aplinkos apsaugos įstaigoje."
+   ],
+   [
+    "Ar pranešimas įspėja valdžią?",
+    "Ne. Jį mato tik programėlės naudotojai. Apie neteisėtą kirtimą praneškite įstaigoms; nelaimės atveju skambinkite 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "park": "parkas",
+  "natural_monument": "gamtos paminklas"
+ },
+ "filters": {
+  "park": "🌿 Parkai",
+  "tree": "🌳 Medžiai"
+ }
+}

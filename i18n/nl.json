@@ -1,0 +1,55 @@
+{
+ "tagline": "parken en monumentale bomen",
+ "singular": "Groene plek",
+ "fields": {
+  "leisure": "Type",
+  "denotation": "Status",
+  "species": "Soort",
+  "circumference": "Omtrek (m)",
+  "start_date": "Gedateerd",
+  "wheelchair": "Rolstoeltoegang",
+  "opening_hours": "Openingstijden"
+ },
+ "reports": {
+  "ok": "✅ In orde",
+  "damaged": "🪓 Beschadigd",
+  "closed": "⛔ Gesloten"
+ },
+ "landing": {
+  "headline": "Waar kan ik vandaag ademhalen?",
+  "lead": "Parken en monumentale bomen in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🌳",
+    "Bijzondere bomen",
+    "Bomen die als monument in kaart zijn gebracht, met soort waar bekend."
+   ],
+   [
+    "🪓",
+    "Een probleem gezien?",
+    "Meld een beschadigde of gesloten plek."
+   ]
+  ],
+  "faq": [
+   [
+    "Is de bomenlijst officieel?",
+    "Nee. Ze komt uit OpenStreetMap. Vraag de juridische status bij de milieudienst na."
+   ],
+   [
+    "Waarschuwt een melding de autoriteiten?",
+    "Nee. Alleen app-gebruikers zien haar. Meld illegale kap bij de autoriteiten; bel 112 in noodgevallen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "park": "park",
+  "natural_monument": "natuurmonument"
+ },
+ "filters": {
+  "park": "🌿 Parken",
+  "tree": "🌳 Bomen"
+ }
+}

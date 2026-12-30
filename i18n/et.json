@@ -1,0 +1,55 @@
+{
+ "tagline": "pargid ja põlispuud",
+ "singular": "Roheline paik",
+ "fields": {
+  "leisure": "Tüüp",
+  "denotation": "Seisund",
+  "species": "Liik",
+  "circumference": "Ümbermõõt (m)",
+  "start_date": "Dateeritud",
+  "wheelchair": "Ratastooliga ligipääs",
+  "opening_hours": "Lahtiolekuajad"
+ },
+ "reports": {
+  "ok": "✅ Korras",
+  "damaged": "🪓 Kahjustatud",
+  "closed": "⛔ Suletud"
+ },
+ "landing": {
+  "headline": "Kus saab täna hingata?",
+  "lead": "Rumeenia pargid ja põlispuud OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🌳",
+    "Tähelepanuväärsed puud",
+    "Loodusmälestistena kaardistatud puud, liik kui teada."
+   ],
+   [
+    "🪓",
+    "Nägid probleemi?",
+    "Teata kahjustatud või suletud kohast."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas puude nimekiri on ametlik?",
+    "Ei. See pärineb OpenStreetMapist. Õigusliku staatuse saab teada keskkonnaametist."
+   ],
+   [
+    "Kas teade jõuab ametivõimudeni?",
+    "Ei. Seda näevad ainult rakenduse kasutajad. Ebaseaduslikust raiest teata ametivõimudele; hädaolukorras helista 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "park": "park",
+  "natural_monument": "loodusmälestis"
+ },
+ "filters": {
+  "park": "🌿 Pargid",
+  "tree": "🌳 Puud"
+ }
+}
