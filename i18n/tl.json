@@ -1,0 +1,55 @@
+{
+ "tagline": "mga parke at dambuhalang puno",
+ "singular": "Luntiang lugar",
+ "fields": {
+  "leisure": "Uri",
+  "denotation": "Katayuan",
+  "species": "Species",
+  "circumference": "Sirkumperensiya (m)",
+  "start_date": "Petsa",
+  "wheelchair": "Access sa wheelchair",
+  "opening_hours": "Oras"
+ },
+ "reports": {
+  "ok": "✅ Maayos",
+  "damaged": "🪓 Nasira",
+  "closed": "⛔ Sarado"
+ },
+ "landing": {
+  "headline": "Saan ako makakahinga ngayon?",
+  "lead": "Mga parke at dambuhalang puno sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🌳",
+    "Mga natatanging puno",
+    "Ang mga nai-mapa bilang monumento, kasama ang species kung alam."
+   ],
+   [
+    "🪓",
+    "May nakitang problema?",
+    "Iulat ang nasira o saradong lugar."
+   ]
+  ],
+  "faq": [
+   [
+    "Opisyal ba ang listahan ng puno?",
+    "Hindi. Galing ito sa OpenStreetMap. Para sa legal na katayuan, magtanong sa awtoridad pangkalikasan."
+   ],
+   [
+    "Naaabisuhan ba ng ulat ang mga awtoridad?",
+    "Hindi. Mga user ng app lang ang nakakakita nito. Iulat sa mga awtoridad ang ilegal na pagputol; sa emergency tumawag sa 112."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "park": "parke",
+  "natural_monument": "likas na monumento"
+ },
+ "filters": {
+  "park": "🌿 Mga parke",
+  "tree": "🌳 Mga puno"
+ }
+}

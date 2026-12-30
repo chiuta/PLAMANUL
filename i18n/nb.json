@@ -1,0 +1,55 @@
+{
+ "tagline": "parker og monumentale trær",
+ "singular": "Grønt sted",
+ "fields": {
+  "leisure": "Type",
+  "denotation": "Status",
+  "species": "Art",
+  "circumference": "Omkrets (m)",
+  "start_date": "Datert",
+  "wheelchair": "Rullestoltilgang",
+  "opening_hours": "Åpningstider"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "damaged": "🪓 Skadet",
+  "closed": "⛔ Stengt"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg få frisk luft i dag?",
+  "lead": "Parker og monumentale trær i Romania, slik de er merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🌳",
+    "Bemerkelsesverdige trær",
+    "De som er kartlagt som naturminner, med art der den er kjent."
+   ],
+   [
+    "🪓",
+    "Sett et problem?",
+    "Meld fra om et skadet eller stengt sted."
+   ]
+  ],
+  "faq": [
+   [
+    "Er trelisten offisiell?",
+    "Nei. Den kommer fra OpenStreetMap. Sjekk juridisk status hos miljømyndigheten."
+   ],
+   [
+    "Varsler en rapport myndighetene?",
+    "Nei. Bare appens brukere ser den. Meld ulovlig hogst til myndighetene; ring 112 i nødstilfeller."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "park": "park",
+  "natural_monument": "naturminne"
+ },
+ "filters": {
+  "park": "🌿 Parker",
+  "tree": "🌳 Trær"
+ }
+}
